@@ -1,4 +1,4 @@
-interface IPostable {
+export interface IPostable { 
     username: string;
-    post(content:string): void;
+    sharePost(content: string): void;
 }
